@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-08)
+## Unreleased (2026-12-09)
 
 <section class="features">
 
@@ -58,6 +58,7 @@ This release closes the following issue:
 
 <details>
 
+-   [`e398989`](https://github.com/stdlib-js/stdlib/commit/e3989894e8dbdcd7eb6fd513c277039b6854752c) - **docs:** update namespace table of contents [(#17266)](https://github.com/stdlib-js/stdlib/pull/17266) _(by stdlib-bot)_
 -   [`a681c05`](https://github.com/stdlib-js/stdlib/commit/a681c05d03576f51d9783d5b8e35265b1709fb29) - **docs:** fix examples and descriptions [(#17141)](https://github.com/stdlib-js/stdlib/pull/17141) _(by stdlib-bot)_
 -   [`4f70a0f`](https://github.com/stdlib-js/stdlib/commit/4f70a0ff835321a572b652c3d4633cb8944e7fd7) - **feat:** add `stats/base/dists/wald` namespace [(#15861)](https://github.com/stdlib-js/stdlib/pull/15861) _(by Manit Roy, Karan Anand, Philipp Burckhardt)_
 -   [`8fb16e7`](https://github.com/stdlib-js/stdlib/commit/8fb16e7267f1b81c98367d08c83c613bf85e7a8f) - **feat:** add `stats/base/dists/wald/ctor` [(#15859)](https://github.com/stdlib-js/stdlib/pull/15859) _(by Manit Roy, Karan Anand)_
