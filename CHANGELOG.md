@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-09)
+## Unreleased (2026-12-13)
 
 <section class="features">
 
@@ -58,6 +58,15 @@ This release closes the following issue:
 
 <details>
 
+-   [`d51cce6`](https://github.com/stdlib-js/stdlib/commit/d51cce6f0ee73fe7004f682b3157da502fb43d52) - **refactor:** use `constants/float64/nan` in `stats/base/dists/wald/variance` [(#17354)](https://github.com/stdlib-js/stdlib/pull/17354) _(by Razeen Shaheed)_
+-   [`6c6d786`](https://github.com/stdlib-js/stdlib/commit/6c6d7869a383518533e867ab5dd20f984ce04439) - **refactor:** use `constants/float64/nan` in `stats/base/dists/wald/stdev` [(#17353)](https://github.com/stdlib-js/stdlib/pull/17353) _(by Razeen Shaheed)_
+-   [`c193136`](https://github.com/stdlib-js/stdlib/commit/c19313609ac0245139e00480c034b67d3513aab8) - **refactor:** use `constants/float64/nan` in `stats/base/dists/wald/skewness` [(#17352)](https://github.com/stdlib-js/stdlib/pull/17352) _(by Razeen Shaheed)_
+-   [`ed08626`](https://github.com/stdlib-js/stdlib/commit/ed08626567f6b04a693526ac8bfb66d3f442d183) - **refactor:** use `constants/float64/nan` in `stats/base/dists/wald/quantile` [(#17351)](https://github.com/stdlib-js/stdlib/pull/17351) _(by Razeen Shaheed)_
+-   [`17944a6`](https://github.com/stdlib-js/stdlib/commit/17944a67b741c9f0eb1b0c9870a9ea840cb2d312) - **refactor:** use `constants/float64/nan` in `stats/base/dists/wald/mode` [(#17350)](https://github.com/stdlib-js/stdlib/pull/17350) _(by Razeen Shaheed)_
+-   [`175473e`](https://github.com/stdlib-js/stdlib/commit/175473ec241fa071ac944808ef2bd1e52afe8673) - **refactor:** use `constants/float64/nan` in `stats/base/dists/wald/logpdf` [(#17349)](https://github.com/stdlib-js/stdlib/pull/17349) _(by Razeen Shaheed)_
+-   [`969ce39`](https://github.com/stdlib-js/stdlib/commit/969ce391bb6491f6ca73f5d82c8479f86c7a96b0) - **refactor:** use `constants/float64/nan` in `stats/base/dists/wald/logcdf` [(#17348)](https://github.com/stdlib-js/stdlib/pull/17348) _(by Razeen Shaheed)_
+-   [`eb0e0b0`](https://github.com/stdlib-js/stdlib/commit/eb0e0b0e4c71656e481fab5f4745328e19de0c9c) - **refactor:** use `constants/float64/nan` in `stats/base/dists/wald/kurtosis` [(#17347)](https://github.com/stdlib-js/stdlib/pull/17347) _(by Razeen Shaheed)_
+-   [`107a4fe`](https://github.com/stdlib-js/stdlib/commit/107a4fe5c2e933adc71e1be1a01d7fff05e4f2c7) - **refactor:** use `constants/float64/nan` in `stats/base/dists/wald/cdf` [(#17346)](https://github.com/stdlib-js/stdlib/pull/17346) _(by Razeen Shaheed)_
 -   [`e398989`](https://github.com/stdlib-js/stdlib/commit/e3989894e8dbdcd7eb6fd513c277039b6854752c) - **docs:** update namespace table of contents [(#17266)](https://github.com/stdlib-js/stdlib/pull/17266) _(by stdlib-bot)_
 -   [`a681c05`](https://github.com/stdlib-js/stdlib/commit/a681c05d03576f51d9783d5b8e35265b1709fb29) - **docs:** fix examples and descriptions [(#17141)](https://github.com/stdlib-js/stdlib/pull/17141) _(by stdlib-bot)_
 -   [`4f70a0f`](https://github.com/stdlib-js/stdlib/commit/4f70a0ff835321a572b652c3d4633cb8944e7fd7) - **feat:** add `stats/base/dists/wald` namespace [(#15861)](https://github.com/stdlib-js/stdlib/pull/15861) _(by Manit Roy, Karan Anand, Philipp Burckhardt)_
@@ -113,7 +122,7 @@ This release closes the following issue:
 
 ### Contributors
 
-A total of 9 people contributed to this release. Thank you to the following contributors:
+A total of 10 people contributed to this release. Thank you to the following contributors:
 
 -   Athan Reines
 -   Bhargav Dabhade
@@ -124,6 +133,7 @@ A total of 9 people contributed to this release. Thank you to the following cont
 -   Mara Averick
 -   Neeraj Pathak
 -   Philipp Burckhardt
+-   Razeen Shaheed
 
 </section>
 
